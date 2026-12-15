@@ -1,0 +1,18 @@
+# Secrets / private data — never commit
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+debug.keystore
+buft-buses.json
+app-src/app/src/main/assets/buft-buses.json
+*secret*
+*credential*
+
+# Build outputs / old releases (latest APK goes in GitHub Releases, not git)
+*.apk
+*.idsig
+build-*/
+app-aligned.apk
+hosting/firebase-debug.log

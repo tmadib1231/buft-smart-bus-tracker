@@ -1,0 +1,10 @@
+[
+  {
+    "name": "Example Bus",
+    "number": "Example Number",
+    "route": "Example Route",
+    "driverName": "",
+    "driverPhone": "",
+    "trackerUrl": ""
+  }
+]
